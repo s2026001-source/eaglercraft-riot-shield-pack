@@ -1,0 +1,48 @@
+{
+  "credit": "Riot Shield 3D Model for Eaglercraft 26.3",
+  "textures": {
+    "0": "minecraft:item/riot_shield",
+    "particle": "minecraft:item/riot_shield"
+  },
+  "elements": [
+    {
+      "from": [3.0, 1.0, 7.0],
+      "to": [13.0, 15.0, 8.5],
+      "faces": {
+        "north": { "uv": [3.0, 1.0, 13.0, 15.0], "texture": "#0" },
+        "south": { "uv": [3.0, 1.0, 13.0, 15.0], "texture": "#0" },
+        "east": { "uv": [3.0, 1.0, 4.0, 15.0], "texture": "#0" },
+        "west": { "uv": [12.0, 1.0, 13.0, 15.0], "texture": "#0" },
+        "up": { "uv": [3.0, 1.0, 13.0, 2.0], "texture": "#0" },
+        "down": { "uv": [3.0, 14.0, 13.0, 15.0], "texture": "#0" }
+      }
+    }
+  ],
+  "display": {
+    "firstperson_righthand": {
+      "rotation": [0.0, 180.0, 0.0],
+      "translation": [-4.0, -2.0, -2.0],
+      "scale": [1.3, 1.3, 1.3]
+    },
+    "firstperson_lefthand": {
+      "rotation": [0.0, 180.0, 0.0],
+      "translation": [4.0, -2.0, -2.0],
+      "scale": [1.3, 1.3, 1.3]
+    },
+    "thirdperson_righthand": {
+      "rotation": [0.0, 90.0, 0.0],
+      "translation": [0.0, -2.0, 2.0],
+      "scale": [1.2, 1.2, 1.2]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [0.0, 90.0, 0.0],
+      "translation": [0.0, -2.0, 2.0],
+      "scale": [1.2, 1.2, 1.2]
+    },
+    "gui": {
+      "rotation": [0.0, 0.0, 0.0],
+      "translation": [0.0, 0.0, 0.0],
+      "scale": [1.0, 1.0, 1.0]
+    }
+  }
+}
